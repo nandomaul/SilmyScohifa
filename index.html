@@ -54,21 +54,51 @@
     <section id="portofolio" class="shell portfolio" aria-labelledby="judul-portfolio">
       <div class="section-heading">
         <h2 id="judul-portfolio">Pilihan <em>foto</em></h2>
-        <p>Pilih seri untuk melihat tiga foto dari tiap pemotretan.</p>
+        <p>Geser foto di tiap seri untuk melihat semuanya.</p>
       </div>
       <div class="sets grid">
-        <button type="button" class="set-card set-blush" data-gallery="blush" aria-haspopup="dialog" aria-label="Lihat tiga foto seri Blush Studio">
-          <img src="assets/outfit-1-1.webp" alt="" width="1086" height="1524" loading="lazy" decoding="async">
-          <span class="set-meta"><span class="set-title">Blush Studio</span><span class="set-type">Makeup</span></span>
-        </button>
-        <button type="button" class="set-card set-coral" data-gallery="coral" aria-haspopup="dialog" aria-label="Lihat tiga foto seri Coral Tint">
-          <img src="assets/outfit-2-1.webp" alt="" width="1052" height="1495" loading="lazy" decoding="async">
-          <span class="set-meta"><span class="set-title">Coral Tint</span><span class="set-type">Lip tint</span></span>
-        </button>
-        <button type="button" class="set-card set-lavender" data-gallery="lavender" aria-haspopup="dialog" aria-label="Lihat tiga foto seri Lavender Beauty">
-          <img src="assets/outfit-3-2.webp" alt="" width="1096" height="1436" loading="lazy" decoding="async">
-          <span class="set-meta"><span class="set-title">Lavender Beauty</span><span class="set-type">Beauty &amp; skincare</span></span>
-        </button>
+        <article class="set-card" aria-labelledby="seri-blush">
+          <div class="gallery-media">
+            <div class="gallery-track" role="group" aria-label="Foto seri Blush Studio" tabindex="0">
+              <img src="assets/outfit-1-1.webp" alt="Silmy memegang blush compact di studio dengan latar merah muda" width="1086" height="1524" loading="lazy" decoding="async" draggable="false">
+              <img src="assets/outfit-1-2.webp" alt="Silmy menampilkan botol kosmetik frosted dengan dua tangan" width="1086" height="1719" loading="lazy" decoding="async" draggable="false">
+              <img src="assets/outfit-1-3.webp" alt="Silmy menggunakan kuas makeup di pipi" width="1086" height="1558" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="gallery-dots" role="group" aria-label="Pilih foto Blush Studio" hidden></div>
+          </div>
+          <div class="set-meta">
+            <h3 class="set-title" id="seri-blush">Blush Studio</h3>
+            <span class="set-type">Makeup</span>
+          </div>
+        </article>
+        <article class="set-card" aria-labelledby="seri-coral">
+          <div class="gallery-media">
+            <div class="gallery-track" role="group" aria-label="Foto seri Coral Tint" tabindex="0">
+              <img src="assets/outfit-2-1.webp" alt="Silmy memegang lip tint coral di dekat dagu" width="1052" height="1495" loading="lazy" decoding="async" draggable="false">
+              <img src="assets/outfit-2-2.webp" alt="Silmy memperlihatkan aplikator lip tint dengan latar biru muda" width="1024" height="1536" loading="lazy" decoding="async" draggable="false">
+              <img src="assets/outfit-2-3.webp" alt="Silmy memegang lip tint coral dalam pose tegak di samping wajah" width="1052" height="1495" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="gallery-dots" role="group" aria-label="Pilih foto Coral Tint" hidden></div>
+          </div>
+          <div class="set-meta">
+            <h3 class="set-title" id="seri-coral">Coral Tint</h3>
+            <span class="set-type">Lip tint</span>
+          </div>
+        </article>
+        <article class="set-card" aria-labelledby="seri-lavender">
+          <div class="gallery-media">
+            <div class="gallery-track" role="group" aria-label="Foto seri Lavender Beauty" tabindex="0">
+              <img src="assets/outfit-3-2.webp" alt="Silmy menampilkan botol skincare dengan latar lavender" width="1096" height="1436" loading="lazy" decoding="async" draggable="false">
+              <img src="assets/outfit-3-1.webp" alt="Silmy memegang aplikator makeup di dekat bibir" width="1047" height="1501" loading="lazy" decoding="async" draggable="false">
+              <img src="assets/outfit-3-3.webp" alt="Silmy memperlihatkan aplikator dengan ekspresi playful" width="1096" height="1436" loading="lazy" decoding="async" draggable="false">
+            </div>
+            <div class="gallery-dots" role="group" aria-label="Pilih foto Lavender Beauty" hidden></div>
+          </div>
+          <div class="set-meta">
+            <h3 class="set-title" id="seri-lavender">Lavender Beauty</h3>
+            <span class="set-type">Beauty &amp; skincare</span>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -105,18 +135,5 @@
     <a href="#awal">Kembali ke atas</a>
   </footer>
 
-  <dialog id="gallery" aria-labelledby="gallery-title">
-    <div class="gallery-header">
-      <h2 id="gallery-title">Galeri foto</h2>
-      <button type="button" class="gallery-close" aria-label="Tutup galeri" autofocus>Tutup</button>
-    </div>
-    <div class="gallery-photo"><img id="gallery-image" alt=""></div>
-    <div class="gallery-controls">
-      <button type="button" id="gallery-prev">Sebelumnya</button>
-      <p id="gallery-position" aria-live="polite"></p>
-      <button type="button" id="gallery-next">Berikutnya</button>
-    </div>
-    <div id="gallery-thumbs" class="gallery-thumbs" aria-label="Pilih foto"></div>
-  </dialog>
 </body>
 </html>
