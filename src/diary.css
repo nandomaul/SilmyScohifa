@@ -34,3 +34,34 @@ html:has(#outfit-viewer[open]) { overflow:hidden; }
 @media print { #outfit-diary {display:none;} }
 
 .od-sheet.od-seamless { gap: 0; background: transparent; }
+
+/* Diary controls */
+#outfit-diary .od-nav {
+  display:grid;grid-template-columns:44px auto 1fr 44px;gap:14px 10px;
+  align-items:center;width:100%;max-width:355px;margin-top:0;
+}
+#outfit-diary .od-label {grid-column:1/-1;font-size:1.05rem;}
+.od-progress {grid-column:1/-1;background:#ecdde1;height:3px;border-radius:8px;overflow:hidden;margin-bottom:9px}
+.od-progress::before {content:"";display:block;height:100%;background:var(--rose);transform:scaleX(0);transform-origin:left}
+.od-progress.running::before {animation:odtime 5s linear forwards}
+@keyframes odtime {to{transform:scaleX(1)}}
+#outfit-diary .od-nav button {
+  height:44px;width:44px;display:flex;align-items:center;justify-content:center;
+  gap:15px;border:1px solid #d7b6c1;border-radius:30px;color:var(--rose);
+  font:600 15px var(--sans);cursor:pointer
+}
+#outfit-diary .od-step:first-of-type svg {transform:rotate(180deg)}
+#outfit-diary .od-nav .od-step:nth-of-type(2) {width:auto;padding-inline:24px;background:var(--rose);color:white;border:none}
+#outfit-diary .od-toggle {grid-column:4}
+#outfit-diary .od-nav button:hover {background:var(--pink)}
+#outfit-diary .od-nav .od-step:nth-of-type(2):hover {background:var(--rose-dark)}
+#outfit-viewer .od-step {background:#ffffff24;border-radius:50%;margin-left:6px;display:grid;place-items:center}
+@media(max-width:650px){
+ #outfit-diary .od-nav {max-width:none;margin-top:14px;grid-template-columns:1fr 44px 44px auto;gap:10px 6px}
+ #outfit-diary .od-label {grid-column:1;font-size:.9rem;line-height:1.35}
+ #outfit-diary .od-toggle {grid-column:2;grid-row:1}
+ #outfit-diary .od-nav .od-step:nth-of-type(2) {padding-inline:14px;gap:6px}
+ .od-progress{grid-row:2;margin:0}
+}
+@media(prefers-reduced-motion:reduce){.od-progress.running::before{animation:none}}
+@media(min-width:651px){#outfit-diary .od-progress{grid-row:2} #outfit-diary .od-toggle{grid-row:3}}
