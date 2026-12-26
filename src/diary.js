@@ -4,6 +4,7 @@ import './diary.css'
 // Masukkan 4 WebP rasio 3:4 ke public/assets/diary/. Gunakan nama file berbeda untuk tiap outfit.
 const looks = [
   { name: 'Soft Blush', photos: ['3.webp', '4.webp', '2.webp', '1.webp'] },
+  { name: 'Lilac Love', seamless: true, photos: ['lilac-04.webp', 'lilac-02.webp', 'lilac-01.webp', 'lilac-03.webp'] },
 ]
 
 const root = document.querySelector('#outfit-diary')
@@ -28,6 +29,7 @@ function carousel(host, enlarged) {
   for (const [i, look] of looks.entries()) {
     const slide = element(enlarged ? 'div' : 'button', 'od-sheet',
       (enlarged ? '' : 'Perbesar empat foto ') + look.name)
+    if (look.seamless) slide.classList.add('od-seamless')
     if (!enlarged) slide.onclick = () => {
       dialog.showModal()
       viewer.go(i, true)

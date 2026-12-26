@@ -32,3 +32,5 @@ html:has(#outfit-viewer[open]) { overflow:hidden; }
   #outfit-diary .od-nav {grid-column:1;align-self:start;max-width:22rem;}
 }
 @media print { #outfit-diary {display:none;} }
+
+.od-sheet.od-seamless { gap: 0; background: transparent; }
