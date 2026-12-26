@@ -18,3 +18,6 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
     reveal.observe(section);
   }
 }
+import './diary.js'
+
+import './photo-preview.js'
